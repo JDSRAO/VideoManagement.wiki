@@ -1,1 +1,1 @@
-Welcome to the VideoManagement wiki!
+Welcome to the Media Indexer wiki!
